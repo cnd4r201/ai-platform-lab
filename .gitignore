@@ -1,0 +1,36 @@
+# Secrets: never commit them
+.env
+.env.*
+!.env.example
+*.pem
+secrets/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Data and model artifacts
+data/raw/
+data/processed/
+mlruns/
+*.parquet
+*.sqlite
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+
+# Kubernetes / Helm
+deploy/k8s/charts/*.tgz
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
